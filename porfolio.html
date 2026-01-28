@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S Poojitha | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{background:#0f172a;color:#e5e7eb;line-height:1.6}
+    header{position:sticky;top:0;background:#020617;padding:15px 40px;display:flex;justify-content:space-between;align-items:center;z-index:100}
+    header h1{font-size:22px;color:#38bdf8}
+    nav a{color:#e5e7eb;margin-left:20px;text-decoration:none;font-weight:500}
+    nav a:hover{color:#38bdf8}
+    section{padding:80px 40px;max-width:1100px;margin:auto}
+    .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+    .hero h2{font-size:40px;margin-bottom:10px}
+    .hero span{color:#38bdf8}
+    .hero p{opacity:.85}
+    .btn{display:inline-block;margin-top:20px;padding:12px 28px;border-radius:30px;background:#38bdf8;color:#020617;font-weight:600;text-decoration:none}
+    .about,.skills,.gallery,.contact{background:#020617;border-radius:20px;margin-top:40px}
+    .section-title{font-size:28px;margin-bottom:20px;color:#38bdf8}
+    .skills-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px}
+    .skill{background:#0f172a;padding:15px;border-radius:12px;text-align:center}
+    .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+    .gallery-grid img{width:100%;border-radius:15px;transition:transform .4s}
+    .gallery-grid img:hover{transform:scale(1.05)}
+    footer{text-align:center;padding:30px;opacity:.6}
+    @media(max-width:900px){.hero{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Poojitha</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Hello, I'm <span>S Poojitha</span></h2>
+    <p>Final-year engineering student | Aspiring Software Engineer | Passionate about building clean, user-friendly web experiences.</p>
+    <a class="btn" href="#contact">Get in Touch</a>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h3 class="section-title">About Me</h3>
+  <p>I am a motivated engineering student currently pursuing my degree, with strong interest in full-stack development, problem solving, and modern web technologies. I enjoy learning by building projects and continuously improving my skills.</p>
+  <br>
+  <ul>
+    <li>🎓 Graduation Year: 2026</li>
+    <li>💻 Interested in: Web Development </li>
+    <li>🌱 Currently learning: Java, Python, SQL</li>
+  </ul>
+</section>
+
+<section id="skills" class="skills">
+  <h3 class="section-title">Skills</h3>
+  <div class="skills-list">
+    <div class="skill">HTML & CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">Java</div>
+    <div class="skill">Python</div>
+    <div class="skill">SQL</div>
+  </div>
+</section>
+
+<section id="certifications" class="skills">
+  <h3 class="section-title">Certifications</h3>
+  <div class="skills-list">
+    <div class="skill">Java Programming Certification</div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h3 class="section-title">Contact</h3>
+  <p>Email: spoojitha2022@gmail.com</p>
+  <p>LinkedIn: www.linkedin.com/in/s-poojitha-05b3b925a</p>
+  <p>GitHub:https://github.com/Spoojitha-24</p>
+</section>
+
+<footer>
+  © 2026 S Poojitha. All rights reserved.
+</footer>
+
+</body>
+</html>
